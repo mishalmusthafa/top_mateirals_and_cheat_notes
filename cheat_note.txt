@@ -1,0 +1,5 @@
+Git Basics:
+1. Getting Started with Git: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control  :
+(Chapter 1.1 to 1.4 This explains what is diff. between git and other version controls and how git works)
+
+2. Cheat sheet for commonly used Git command: https://www.theodinproject.com/lessons/foundations-git-basics#cheatsheet
