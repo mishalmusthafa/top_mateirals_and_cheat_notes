@@ -3,3 +3,5 @@ Git Basics:
 (Chapter 1.1 to 1.4 This explains what is diff. between git and other version controls and how git works)
 
 2. Cheat sheet for commonly used Git command: https://www.theodinproject.com/lessons/foundations-git-basics#cheatsheet
+
+Just checking the commit with the new text editor
