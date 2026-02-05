@@ -4,4 +4,8 @@ Git Basics:
 
 2. Cheat sheet for commonly used Git command: https://www.theodinproject.com/lessons/foundations-git-basics#cheatsheet
 
-Just checking the commit with the new text editor
+3. Revise the git commit messages
+
+	Go through the git commit part, Not have been finished fully. Link: https://www.theodinproject.com/lessons/foundations-commit-messages
+
+
